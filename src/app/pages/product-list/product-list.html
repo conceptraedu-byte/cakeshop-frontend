@@ -1,0 +1,161 @@
+<app-navbar></app-navbar>
+
+<!-- ═══════════════════════════════ -->
+<!-- CATALOG HERO BANNER            -->
+<!-- ═══════════════════════════════ -->
+<section class="catalog-hero">
+  <div class="hero-container">
+    <span class="eyebrow-text">✦ HANDCRAFTED DAILY FOR YOU ✦</span>
+    <h1 class="catalog-title">Our Sweet <em>Patisserie Catalog</em></h1>
+    <p class="catalog-subtitle">From legendary dark chocolate brownies to celebration custom cakes, pick your perfect treat.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- CATALOG FILTER & GRID SECTION   -->
+<!-- ═══════════════════════════════ -->
+<section class="catalog-main-section">
+  <div class="section-container">
+
+    <!-- SEARCH & FILTER BAR -->
+    <div class="search-filter-wrapper">
+      
+      <!-- Category Tabs -->
+      <div class="category-tabs">
+        <button
+          *ngFor="let tab of ['All', 'Cakes', 'Brownies', 'Pastries', 'Chocolates', 'Macarons']"
+          class="tab-btn"
+          [class.active]="selectedCategory === tab"
+          (click)="selectCategory(tab)"
+        >
+          {{ tab | uppercase }}
+        </button>
+      </div>
+
+      <!-- Search Input -->
+      <div class="search-box-shell">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          placeholder="Search desserts, ingredients..."
+          class="search-input"
+          [(ngModel)]="searchQuery"
+          (input)="filterProducts()"
+        >
+      </div>
+
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <div class="products-grid-wrapper" *ngIf="filteredProducts.length > 0; else noProducts">
+      
+      <div class="product-card" *ngFor="let cake of filteredProducts">
+        
+        <div class="card-image-outer">
+          <div class="card-image-background" [style.background]="cake.gradient">
+            <span class="card-large-emoji">{{ cake.emoji }}</span>
+            <div class="card-glare-effect"></div>
+          </div>
+          <div class="card-special-badge" *ngIf="cake.badge">{{ cake.badge }}</div>
+          <button class="card-bag-add-btn" (click)="addToCart(cake)" aria-label="Add to cart">
+            🛒
+          </button>
+        </div>
+
+        <div class="card-content-block">
+          <span class="card-tag">{{ cake.category }}</span>
+          <h3 class="card-item-title">{{ cake.name }}</h3>
+          <p class="card-item-description">{{ cake.description }}</p>
+          
+          <div class="card-footer-line">
+            <div class="card-price-display">
+              <span class="price-symbol">₹</span>
+              <span class="price-value">{{ cake.price }}</span>
+            </div>
+            <div class="card-star-rating">
+              <span class="star-icon-gold">★</span>
+              <span class="rating-number">{{ cake.rating }}</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- NO PRODUCTS FALLBACK -->
+    <ng-template #noProducts>
+      <div class="no-products-fallback">
+        <span class="fallback-emoji">🧁</span>
+        <h3>No sweet treats match your search</h3>
+        <p>Try searching another keyword or choose a different category tab.</p>
+        <button class="btn-reset-filters" (click)="searchQuery = ''; selectedCategory = 'All'; filterProducts()">
+          VIEW ALL PRODUCTS
+        </button>
+      </div>
+    </ng-template>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- NEWSLETTER BANNER               -->
+<!-- ═══════════════════════════════ -->
+<section class="newsletter-banner">
+  <div class="section-container inner-newsletter">
+    <h2>Join the Dessert Club</h2>
+    <p>Sign up to receive sweet news, special promotions, and secret recipes straight to your inbox.</p>
+    <div class="newsletter-input-row">
+      <input type="email" placeholder="Your email address...">
+      <button class="btn-nl-submit">JOIN</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- FOOTER                         -->
+<!-- ═══════════════════════════════ -->
+<footer class="patisserie-footer" id="footer">
+  <div class="section-container footer-layout-grid">
+
+    <div class="footer-identity-column">
+      <div class="footer-brand-header">
+        <span class="brand-cursive-title">sweet delights</span>
+        <span class="brand-est-label">ARTISAN BAKERY · EST. 2016</span>
+      </div>
+      <p class="footer-brand-description">
+        Indulging sweet tooths since 2016. Delivering the finest cakes, 
+        premium Belgian chocolate brownies, and European desserts right to your doorstep.
+      </p>
+    </div>
+
+    <div class="footer-links-column">
+      <h4 class="footer-column-heading">OUR MENU</h4>
+      <a href="/products">Signature Cakes</a>
+      <a href="/products">Cream Brownies</a>
+      <a href="/products">Macarons &amp; Tarts</a>
+      <a href="/products">Tea-Time Specials</a>
+      <a href="/products">Gift Boxes</a>
+    </div>
+
+    <div class="footer-links-column">
+      <h4 class="footer-column-heading">COMPANY</h4>
+      <a href="/#hero">Our Story</a>
+      <a href="/#why-us">Why Choose Us</a>
+      <a href="/#testimonials">Reviews &amp; Press</a>
+      <a href="/contact">Contact Us</a>
+    </div>
+
+    <div class="footer-links-column">
+      <h4 class="footer-column-heading">CONTACT &amp; HOURS</h4>
+      <span class="footer-contact-item">📍 12, Baker Street, Mumbai - 400001</span>
+      <span class="footer-contact-item">📞 +91 98765 43210</span>
+      <span class="footer-contact-item">✉️ order&#64;sweetdelights.in</span>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom-bar">
+    <span class="copyright-notice">© 2026 Sweet Delights Patisserie Private Limited. All rights reserved.</span>
+  </div>
+</footer>

@@ -1,0 +1,458 @@
+<app-navbar></app-navbar>
+
+<!-- ═══════════════════════════════ -->
+<!-- HERO SECTION                   -->
+<!-- ═══════════════════════════════ -->
+<section class="hero-section" id="hero">
+
+  <!-- Elegant white illustrative stars -->
+  <div class="hero-star star-left-1">✦</div>
+  <div class="hero-star star-left-2">✦</div>
+  <div class="hero-star star-right-1">✦</div>
+  <div class="hero-star star-right-2">✦</div>
+
+  <div class="hero-container">
+
+    <!-- LEFT COLUMN -->
+    <div class="hero-left" [class.visible]="heroVisible">
+
+      <div class="brand-eyebrow">
+        <span>EST. 2016</span>
+        <span class="eyebrow-dot"></span>
+        <span>FOOD OF THE GODS</span>
+      </div>
+
+      <h1 class="hero-title">
+        Slice into endless<br>
+        <span class="title-serif">cake delight!</span>
+      </h1>
+
+      <p class="hero-subtitle-text">
+        PICK FROM OUR HANDCRAFTED SWEET TREATS
+      </p>
+
+      <p class="hero-description">
+        Baked fresh every morning in small batches. We use only the finest natural ingredients, 
+        premium Belgian chocolate, and seasonal fruits to craft pure magic.
+      </p>
+
+      <div class="hero-actions">
+        <button class="btn-hero-order" (click)="onOrder()" id="btn-hero-order">
+          ORDER NOW
+        </button>
+        <button class="btn-hero-explore" (click)="onAbout()" id="btn-hero-explore">
+          EXPLORE MENU
+        </button>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN: DELICIOUS CAKE CANVAS -->
+    <div class="hero-right" [class.visible]="heroVisible">
+
+      <div class="cake-showcase-canvas" #cakeScene>
+
+        <!-- Decorative illustrated circle behind -->
+        <div class="decorative-plate-glow"></div>
+
+        <!-- Fully detailed signature pink dripping cake wrapper -->
+        <div class="signature-cake-wrap" #cakeWrap>
+          <div class="cake-tier top-tier">
+            <div class="dripping-icing"></div>
+            <div class="candles">
+              <div class="candle-stick"><div class="wick-flame"></div></div>
+              <div class="candle-stick"><div class="wick-flame"></div></div>
+            </div>
+          </div>
+          <div class="cake-tier middle-tier">
+            <div class="cream-roses">
+              <span>🌸</span><span>🌸</span><span>🌸</span>
+            </div>
+          </div>
+          <div class="cake-tier bottom-tier">
+            <div class="gold-piping">
+              <span>✨</span><span>✨</span><span>✨</span><span>✨</span>
+            </div>
+          </div>
+          <div class="patisserie-stand">
+            <div class="glass-plate"></div>
+            <div class="metal-stem"></div>
+            <div class="metal-base"></div>
+          </div>
+        </div>
+
+        <!-- Floating berries and treats -->
+        <div class="floating-treat ft-strawberry">🍓</div>
+        <div class="floating-treat ft-cherry">🍒</div>
+        <div class="floating-treat ft-macaron">🧁</div>
+        <div class="floating-treat ft-cookie">🍪</div>
+
+        <!-- Info Pills -->
+        <div class="patisserie-badge badge-top-right">
+          <span class="badge-icon">🎂</span>
+          <div class="badge-content">
+            <span class="badge-title">Classic Cheesecakes</span>
+            <span class="badge-desc">from ₹180 / slice</span>
+          </div>
+        </div>
+
+        <div class="patisserie-badge badge-bottom-left">
+          <span class="badge-icon">🍫</span>
+          <div class="badge-content">
+            <span class="badge-title">Belgian Truffle</span>
+            <span class="badge-desc">Premium Quality</span>
+          </div>
+        </div>
+
+        <!-- Freshness Stamp -->
+        <div class="freshness-stamp">
+          <span class="stamp-check">✓</span>
+          100% EGGLESS AVAILABLE
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- SWEET MARQUEE BANNER           -->
+<!-- ═══════════════════════════════ -->
+<div class="marquee-ribbon">
+  <div class="marquee-track">
+    <span>🍰 SIGNATURE BROWNIES</span>
+    <span class="divider-star">✦</span>
+    <span>🎂 CUSTOM CELEBRATION CAKES</span>
+    <span class="divider-star">✦</span>
+    <span>🧁 TEA-TIME DELIGHTS</span>
+    <span class="divider-star">✦</span>
+    <span>🍪 ARTISANAL COOKIES</span>
+    <span class="divider-star">✦</span>
+    <span>🥖 FRESHLY BAKED SOURDOUGH</span>
+    <span class="divider-star">✦</span>
+    <span>🍫 BELGIAN CHOCOLATE TRUFFLES</span>
+    <span class="divider-star">✦</span>
+    <!-- Repeat for infinite scroll loop -->
+    <span>🍰 SIGNATURE BROWNIES</span>
+    <span class="divider-star">✦</span>
+    <span>🎂 CUSTOM CELEBRATION CAKES</span>
+    <span class="divider-star">✦</span>
+    <span>🧁 TEA-TIME DELIGHTS</span>
+    <span class="divider-star">✦</span>
+    <span>🍪 ARTISANAL COOKIES</span>
+    <span class="divider-star">✦</span>
+    <span>🥖 FRESHLY BAKED SOURDOUGH</span>
+    <span class="divider-star">✦</span>
+    <span>🍫 BELGIAN CHOCOLATE TRUFFLES</span>
+    <span class="divider-star">✦</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ -->
+<!-- INTRO STORY BANNER SECTION     -->
+<!-- ═══════════════════════════════ -->
+<section class="intro-story-section">
+  <div class="section-container story-grid">
+    <div class="story-image-wrap">
+      <div class="story-image-frame">
+        <div class="corner-element top-left"></div>
+        <div class="corner-element top-right"></div>
+        <div class="corner-element bottom-left"></div>
+        <div class="corner-element bottom-right"></div>
+        <!-- High visual emoji presentation of bakery basket -->
+        <div class="illustrative-bakery-basket">
+          <span class="basket-emoji">🧺</span>
+          <div class="spilling-treats">
+            <span>🥖</span><span>🥐</span><span>🍪</span><span>🍰</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="story-content">
+      <span class="section-tag-gold">✦ THE LEGENDARY TASTE ✦</span>
+      <h2 class="story-heading">Food of the Gods,<br><em>Crafted for You</em></h2>
+      <p class="story-paragraph">
+        Our journey started with a simple promise: to share the joy of premium, authentic European baking. 
+        From our iconic chocolate brownies that took the city by storm, to our delicate pastries, 
+        every single recipe has been perfected over generations.
+      </p>
+      <button class="btn-know-more" (click)="onAbout()" id="btn-know-story">
+        KNOW MORE
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- FEATURED PRODUCTS              -->
+<!-- ═══════════════════════════════ -->
+<section class="featured-section" id="featured">
+  <div class="section-container">
+
+    <div class="section-header" #featuredHeader>
+      <span class="section-tag-gold">✦ FRESH OUT OF THE OVEN ✦</span>
+      <h2 class="patisserie-title">Our Bestselling Sweet Treats</h2>
+      <div class="header-divider-diamonds">
+        <span>◆</span><span>◆</span><span>◆</span><span>◆</span>
+      </div>
+      <p class="section-sub-text">Handcrafted daily, selected with passion, and packed with indulgence.</p>
+    </div>
+
+    <div class="product-grid">
+      <div class="product-card" *ngFor="let cake of featuredCakes; let i = index"
+           [style.animation-delay]="i * 120 + 'ms'"
+           [class.revealed]="featuredVisible">
+
+        <div class="card-image-outer">
+          <div class="card-image-background" [style.background]="cake.gradient">
+            <span class="card-large-emoji">{{ cake.emoji }}</span>
+            <div class="card-glare-effect"></div>
+          </div>
+          <div class="card-special-badge" *ngIf="cake.badge">{{ cake.badge }}</div>
+          <button class="card-bag-add-btn" (click)="addToCart(cake)" aria-label="Add to cart">
+            <i class="fas fa-shopping-bag"></i>
+          </button>
+        </div>
+
+        <div class="card-content-block">
+          <span class="card-tag">{{ cake.category }}</span>
+          <h3 class="card-item-title">{{ cake.name }}</h3>
+          <p class="card-item-description">{{ cake.description }}</p>
+          
+          <div class="card-footer-line">
+            <div class="card-price-display">
+              <span class="price-symbol">₹</span>
+              <span class="price-value">{{ cake.price }}</span>
+            </div>
+            <div class="card-star-rating">
+              <span class="star-icon-gold">★</span>
+              <span class="rating-number">{{ cake.rating }}</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="featured-footer-cta">
+      <button class="btn-view-all-products" (click)="onViewAll()" id="btn-view-all">
+        VIEW ALL PRODUCTS
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- CATEGORIES SECTION             -->
+<!-- ═══════════════════════════════ -->
+<section class="categories-section" id="categories">
+  <div class="section-container">
+
+    <div class="cat-header" #catHeader>
+      <span class="section-tag-gold">✦ EXPLORE OUR PATISSERIE ✦</span>
+      <h2 class="patisserie-title">Browse by Category</h2>
+      <div class="header-divider-diamonds">
+        <span>◆</span><span>◆</span><span>◆</span><span>◆</span>
+      </div>
+    </div>
+
+    <div class="cat-grid">
+      <div class="cat-card" *ngFor="let cat of categories; let i = index"
+           [style.animation-delay]="i * 100 + 'ms'"
+           [class.revealed]="catVisible">
+        <div class="cat-card-bg" [style.background]="cat.gradient"></div>
+        <div class="cat-card-content">
+          <span class="cat-card-emoji">{{ cat.emoji }}</span>
+          <h3 class="cat-card-name">{{ cat.name }}</h3>
+          <span class="cat-card-count">{{ cat.count }} DELICACIES</span>
+        </div>
+        <div class="cat-card-arrow">VIEW MORE</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- WHY CHOOSE US                  -->
+<!-- ═══════════════════════════════ -->
+<section class="whyus-section" id="why-us">
+  <div class="section-container whyus-grid">
+
+    <div class="whyus-left" [class.visible]="whyVisible" #whyLeft>
+      <span class="section-tag-gold">✦ THE SWEET STANDARDS ✦</span>
+      <h2 class="patisserie-title text-left">Why Sweet Delights?</h2>
+      <p class="whyus-subtext">
+        Every dessert that leaves our kitchen represents our commitment to pure, unadulterated baking pleasure. 
+        We do not cut corners, we do not use artificial preservatives, and we bake fresh every single day.
+      </p>
+      
+      <!-- Call out illustration -->
+      <div class="quality-seal-wrap">
+        <div class="seal-badge">👑</div>
+        <div class="seal-text">
+          <h5>Premium Quality Guaranteed</h5>
+          <p>Approved by pastry connoisseurs nationwide.</p>
+        </div>
+      </div>
+
+      <button class="btn-know-more" (click)="onOrder()" style="margin-top: 1.5rem;" id="btn-whyus-order">
+        ORDER NOW
+      </button>
+    </div>
+
+    <div class="whyus-right">
+      <div class="perk-card-block" *ngFor="let perk of perks; let i = index"
+           [style.animation-delay]="i * 100 + 'ms'"
+           [class.revealed]="whyVisible">
+        <div class="perk-icon-shell" [style.background]="perk.bg">{{ perk.icon }}</div>
+        <div class="perk-info">
+          <h4 class="perk-title-text">{{ perk.title }}</h4>
+          <p class="perk-body-text">{{ perk.body }}</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- TESTIMONIALS SECTION           -->
+<!-- ═══════════════════════════════ -->
+<section class="testimonials-section" id="testimonials">
+  <div class="section-container">
+
+    <div class="section-header" #testiHeader>
+      <span class="section-tag-gold">✦ STORIES OF INDULGENCE ✦</span>
+      <h2 class="patisserie-title">Confectionery Confessions</h2>
+      <div class="header-divider-diamonds">
+        <span>◆</span><span>◆</span><span>◆</span><span>◆</span>
+      </div>
+    </div>
+
+    <div class="testi-grid">
+      <div class="testi-card-box" *ngFor="let t of testimonials; let i = index"
+           [style.animation-delay]="i * 120 + 'ms'"
+           [class.revealed]="testiVisible">
+        <div class="testi-stars-row">
+          <span *ngFor="let s of [1,2,3,4,5]">★</span>
+        </div>
+        <blockquote class="testi-quote-text">"{{ t.quote }}"</blockquote>
+        <div class="testi-client-profile">
+          <div class="client-avatar-shell">{{ t.initials }}</div>
+          <div class="client-meta">
+            <span class="client-name-text">{{ t.name }}</span>
+            <span class="client-role-text">{{ t.title }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- NUMERICAL STATS BANNER         -->
+<!-- ═══════════════════════════════ -->
+<section class="stats-section" id="stats">
+  <div class="section-container stats-grid">
+    <div class="stat-block-item" *ngFor="let s of statsData; let i = index"
+         [style.animation-delay]="i * 150 + 'ms'"
+         [class.revealed]="statsVisible">
+      <div class="sblock-emoji">{{ s.icon }}</div>
+      <div class="sblock-counter">{{ s.value }}</div>
+      <div class="sblock-description">{{ s.label }}</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- NEWSLETTER SECTION             -->
+<!-- ═══════════════════════════════ -->
+<section class="newsletter-section" id="newsletter">
+  <div class="section-container nl-inner-box">
+    <div class="nl-envelope-icon">💌</div>
+    <h2 class="nl-heading">Join the Sweet Club</h2>
+    <p class="nl-sub-paragraph">Subscribe to receive first access to seasonal specials, recipes, and exclusive discount codes!</p>
+    
+    <form class="nl-subscription-form" (submit)="onSubscribe($event)" id="newsletter-form">
+      <input
+        type="email"
+        placeholder="Enter your email address..."
+        class="nl-email-input-field"
+        [(ngModel)]="emailInput"
+        name="email"
+        id="email-input"
+        required
+      />
+      <button type="submit" class="nl-submit-action-btn" id="btn-subscribe">
+        SUBSCRIBE
+      </button>
+    </form>
+    <p class="nl-disclaimer">We respect your privacy. Unsubscribe at any time.</p>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════ -->
+<!-- SIGNATURE MINT GREEN FOOTER    -->
+<!-- ═══════════════════════════════ -->
+<footer class="patisserie-footer" id="footer">
+  <div class="section-container footer-layout-grid">
+
+    <div class="footer-identity-column">
+      <div class="footer-brand-header">
+        <span class="brand-cursive-title">sweet delights</span>
+        <span class="brand-est-label">ARTISAN BAKERY · EST. 2016</span>
+      </div>
+      <p class="footer-brand-description">
+        Indulging sweet tooths since 2016. Delivering the finest cakes, 
+        premium Belgian chocolate brownies, and European desserts right to your doorstep.
+      </p>
+      <div class="footer-social-media-links">
+        <a href="#" aria-label="Instagram" class="brand-social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="brand-social-icon"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Twitter" class="brand-social-icon"><i class="fab fa-twitter"></i></a>
+        <a href="#" aria-label="WhatsApp" class="brand-social-icon"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-links-column">
+      <h4 class="footer-column-heading">OUR MENU</h4>
+      <a href="#featured">Signature Cakes</a>
+      <a href="#featured">Cream Brownies</a>
+      <a href="#categories">Macarons &amp; Tarts</a>
+      <a href="#categories">Tea-Time Specials</a>
+      <a href="#featured">Gift Boxes</a>
+    </div>
+
+    <div class="footer-links-column">
+      <h4 class="footer-column-heading">COMPANY</h4>
+      <a href="#hero">Our Story</a>
+      <a href="#why-us">Why Choose Us</a>
+      <a href="#testimonials">Reviews &amp; Press</a>
+      <a href="#newsletter">Careers</a>
+      <a href="#newsletter">Store Locator</a>
+    </div>
+
+    <div class="footer-links-column">
+      <h4 class="footer-column-heading">CONTACT &amp; HOURS</h4>
+      <span class="footer-contact-item">📍 12, Baker Street, Mumbai - 400001</span>
+      <span class="footer-contact-item">📞 +91 98765 43210 / 022-2624100</span>
+      <span class="footer-contact-item">✉️ order&#64;sweetdelights.in</span>
+      <span class="footer-contact-item">⏰ Mon–Sun: 8:00 AM – 11:00 PM</span>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom-bar">
+    <span class="copyright-notice">© 2026 Sweet Delights Patisserie Private Limited. All rights reserved.</span>
+    <div class="footer-bottom-nav">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>

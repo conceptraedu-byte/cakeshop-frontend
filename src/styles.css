@@ -1,1 +1,41 @@
-/* You can add global styles to this file, and also import other style files */
+/* ═══════════════════════════════════════════
+   GLOBAL STYLES — Sweet Delights Patisserie
+═══════════════════════════════════════════ */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Outfit', 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #F9F6EE; /* Cozy Warm Cream Backdrop */
+  color: #83683C;     /* Theobroma Gold-Olive Accent Text */
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img { display: block; max-width: 100%; }
+
+button { font-family: inherit; }
+
+/* Elegant minimal scrollbar themed to deep chocolate and cream */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #F9F6EE; }
+::-webkit-scrollbar-thumb {
+  background: #83683C;
+  border-radius: 4px;
+  border: 2px solid #F9F6EE;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4D3A2F;
+}

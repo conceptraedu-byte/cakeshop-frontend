@@ -1,0 +1,92 @@
+<app-navbar></app-navbar>
+
+<div class="cart-page">
+
+  <!-- LEFT -->
+  <div class="cart-items-section">
+
+    <div class="section-title">
+      <h2>My Cart</h2>
+      <p>{{ cartItems.length }} items added</p>
+    </div>
+
+    <!-- CART ITEM -->
+    <div
+      class="cart-card"
+      *ngFor="let item of cartItems"
+    >
+
+      <div class="cart-image">
+        <img [src]="item.image" alt="">
+      </div>
+
+      <div class="cart-details">
+
+        <h3>{{ item.name }}</h3>
+
+        <p class="weight">
+          {{ item.weight }}
+        </p>
+
+        <div class="quantity-section">
+
+          <button>-</button>
+
+          <span>{{ item.quantity }}</span>
+
+          <button>+</button>
+
+        </div>
+
+      </div>
+
+      <div class="price-section">
+
+        <h3>
+          ₹{{ item.price }}
+        </h3>
+
+        <button class="remove-btn">
+          Remove
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- RIGHT -->
+  <div class="summary-section">
+
+    <h2>Order Summary</h2>
+
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <span>₹2198</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Delivery</span>
+      <span>₹80</span>
+    </div>
+
+    <div class="summary-row">
+      <span>GST</span>
+      <span>₹120</span>
+    </div>
+
+    <div class="summary-divider"></div>
+
+    <div class="summary-total">
+      <span>Total</span>
+      <span>₹2398</span>
+    </div>
+
+    <button class="checkout-btn">
+      Proceed To Checkout
+    </button>
+
+  </div>
+
+</div>

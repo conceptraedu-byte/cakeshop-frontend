@@ -1,0 +1,58 @@
+<!-- TOP ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <span class="announcement-text">🎉 Upto Rs. 200 OFF on your first cake order! Use code: SWEETNEW · Free Delivery above ₹499 🎉</span>
+</div>
+
+<header class="navbar" [class.scrolled]="scrolled" [class.hidden]="hidden">
+
+  <!-- SIGNATURE BRAND LOGO BLOCK -->
+  <a class="logo-brand-block" href="/">
+    <div class="brand-logo-content">
+      <span class="brand-title">sweet</span>
+      <span class="brand-subtitle">delights</span>
+    </div>
+  </a>
+
+  <!-- DESKTOP NAV -->
+  <nav class="nav-links">
+    <a href="/#hero"        class="nav-link">ABOUT US</a>
+    <a href="/products"    class="nav-link">PRODUCTS</a>
+    <a href="/#why-us"      class="nav-link">WHY CHOOSE US</a>
+    <a href="/#testimonials" class="nav-link">REVIEWS</a>
+    <a href="/contact"     class="nav-link">CONTACT US</a>
+  </nav>
+
+  <!-- RIGHT ACTIONS -->
+  <div class="nav-actions">
+
+    <button class="cart-btn" (click)="cart()" id="nav-cart-btn">
+      <span class="cart-icon">🛒</span>
+      <span class="cart-label">CART</span>
+      <span class="cart-count">0</span>
+    </button>
+
+    <button class="order-btn" id="nav-order-btn" (click)="order()">
+      ORDER ONLINE
+    </button>
+
+    <!-- HAMBURGER -->
+    <button class="menu-btn" [class.open]="mobileMenuOpen" (click)="toggleMenu()" id="nav-menu-btn"
+      aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+
+</header>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mobile-menu" [class.open]="mobileMenuOpen">
+  <a href="/#hero"         (click)="closeMenu()">ABOUT US</a>
+  <a href="/products"     (click)="closeMenu()">PRODUCTS</a>
+  <a href="/#why-us"       (click)="closeMenu()">WHY CHOOSE US</a>
+  <a href="/#testimonials" (click)="closeMenu()">REVIEWS</a>
+  <a href="/contact"      (click)="closeMenu()">CONTACT US</a>
+  <a href="#" (click)="closeMenu(); cart()" class="mobile-order">🛒 VIEW CART</a>
+</div>
